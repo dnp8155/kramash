@@ -1,0 +1,71 @@
+# Kramasha — Robots.txt
+# Custom domain: https://www.kramasha.com
+#
+# One rule set for every crawler. Search engines (Google, Bing) and AI assistants (ChatGPT, Perplexity, Claude,
+# Gemini) may read the public site, and none of them may crawl the signed-in app.
+# Note: a crawler named in its own group ignores the "*" group, so the AI crawlers are listed here, in the same
+# group, so the private pages stay closed to them too. (No blank lines inside the group: some older crawlers
+# treat a blank line as the end of it.)
+
+User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-Web
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot
+Allow: /
+Allow: /about
+Allow: /contact
+Allow: /faq
+Allow: /login
+Allow: /register
+Allow: /terms
+Allow: /privacy
+Allow: /refund-policy
+Allow: /p/
+Disallow: /dashboard
+Disallow: /events
+Disallow: /clients
+Disallow: /leads
+Disallow: /team
+Disallow: /financial
+Disallow: /quotation
+Disallow: /invoices
+Disallow: /preferences
+Disallow: /plan
+Disallow: /help
+Disallow: /more
+Disallow: /data-tools
+Disallow: /calendar
+Disallow: /rate-estimator
+Disallow: /sign-pdf
+Disallow: /app-updates
+Disallow: /onboarding
+Disallow: /admin
+Disallow: /client-portal
+Disallow: /team-portal
+Disallow: /portal/
+Disallow: /track/
+Disallow: /review/
+Disallow: /job-sheet/
+Disallow: /invoice/
+Disallow: /q/
+Disallow: /storage
+Disallow: /my-profile
+Disallow: /outside-work
+Disallow: /data-files
+Disallow: /oauth-consent
+Disallow: /reset-password
+Disallow: /client-login
+Disallow: /team-login
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://www.kramasha.com/sitemap.xml
