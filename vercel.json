@@ -1,0 +1,148 @@
+{
+  "rewrites": [
+    {
+      "source": "/q/:token",
+      "destination": "/share-quotation.html"
+    },
+    {
+      "source": "/invoice/:token",
+      "destination": "/share-invoice.html"
+    },
+    {
+      "source": "/portal/:token",
+      "destination": "/share-booking.html"
+    },
+    {
+      "source": "/client-login/:token",
+      "destination": "/share-portal.html"
+    },
+    {
+      "source": "/client-portal",
+      "destination": "/share-portal.html"
+    },
+    {
+      "source": "/track/:token",
+      "destination": "/share-tracking.html"
+    },
+    {
+      "source": "/review/:token",
+      "destination": "/share-review.html"
+    },
+    {
+      "source": "/job-sheet/:token",
+      "destination": "/share-jobsheet.html"
+    },
+    {
+      "source": "/team-login/:token",
+      "destination": "/share-team.html"
+    },
+    {
+      "source": "/team-portal",
+      "destination": "/share-team.html"
+    },
+    {
+      "source": "/p/:slug",
+      "destination": "/share-profile.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/share-about.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/share-terms.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/share-privacy.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/share-contact.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/share-faq.html"
+    },
+    {
+      "source": "/changelog",
+      "destination": "/share-changelog.html"
+    },
+    {
+      "source": "/pricing",
+      "destination": "/share-pricing.html"
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/share-refund.html"
+    },
+    {
+      "source": "/:page(dashboard|events|clients|leads|team|team-portal|team-login|financial|quotation|invoices|invoice|preferences|plan|help|more|my-profile|outside-work|refer|storage|data-files|data-tools|rate-estimator|sign-pdf|app-updates|calendar|install|login|register|forgot-password|reset-password|phone-login|oauth-consent|onboarding|unauthorized|admin|client-login|client-portal|embed|p|q|portal|track|review|job-sheet)/:rest*",
+      "destination": "/app.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/(ard|ai-catalog).json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/embed.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(png|jpg|jpeg|gif|webp|svg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(woff|woff2|ttf|eot)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
